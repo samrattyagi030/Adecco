@@ -1,0 +1,448 @@
+Adecco.SRE/
+│── index.html
+│── style.css
+│── script.js
+│── customer.html
+│── complaint.html
+│── wallet.html
+│── employee-login.html
+│── dashboard.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adecco.SRE - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Adecco.SRE</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="customer.html">New Customer</a>
+    <a href="complaint.html">Complaint</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="employee-login.html">Employee Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to Adecco.SRE</h2>
+  <p>Your trusted platform for staffing, customer support and workforce solutions.</p>
+  <a class="btn" href="customer.html">Register New Customer</a>
+</section>
+
+<section class="section">
+  <h3>Our Services</h3>
+  <div class="grid">
+
+    <div class="card">
+      <h4>New Customer Registration</h4>
+      <p>Register customers quickly and manage their details easily.</p>
+    </div>
+
+    <div class="card">
+      <h4>Customer Complaint System</h4>
+      <p>Submit complaints and track support tickets efficiently.</p>
+    </div>
+
+    <div class="card">
+      <h4>Wallet Management</h4>
+      <p>Manage wallet balance, add money, and withdraw records.</p>
+    </div>
+
+    <div class="card">
+      <h4>Employee Portal</h4>
+      <p>Employees can login securely and manage dashboard services.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Adecco.SRE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #222;
+}
+
+header {
+  background: #0b1f3a;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  color: white;
+  font-size: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+.hero {
+  padding: 80px 40px;
+  background: linear-gradient(to right, #0b1f3a, #1d4b8f);
+  color: white;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #ffcc00;
+  color: black;
+  padding: 12px 22px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #e6b800;
+}
+
+.section {
+  padding: 60px 40px;
+}
+
+.section h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #0b1f3a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #1d4b8f;
+}
+
+.form-box {
+  max-width: 600px;
+  background: white;
+  padding: 25px;
+  margin: auto;
+  border-radius: 14px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.form-box button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #0b1f3a;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: #1d4b8f;
+}
+
+footer {
+  background: #0b1f3a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.success {
+  color: green;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+@media(max-width: 700px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  nav {
+    margin-top: 10px;
+  }
+}function showMessage(msg) {
+  document.getElementById("message").innerHTML = msg;
+}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Customer - Adecco.SRE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Adecco.SRE</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="customer.html">New Customer</a>
+    <a href="complaint.html">Complaint</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="employee-login.html">Employee Login</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h3>New Customer Registration</h3>
+
+  <div class="form-box">
+    <form onsubmit="showMessage('Customer Registered Successfully!'); return false;">
+      <input type="text" placeholder="Customer Name" required>
+      <input type="text" placeholder="Mobile Number" required>
+      <input type="email" placeholder="Email ID" required>
+      <input type="text" placeholder="Address" required>
+      <button type="submit">Register Customer</button>
+      <p id="message" class="success"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Adecco.SRE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint - Adecco.SRE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Adecco.SRE</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="customer.html">New Customer</a>
+    <a href="complaint.html">Complaint</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="employee-login.html">Employee Login</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h3>Customer Complaint Form</h3>
+
+  <div class="form-box">
+    <form onsubmit="showMessage('Complaint Submitted Successfully! Ticket ID: #ADE001'); return false;">
+      <input type="text" placeholder="Customer Name" required>
+      <input type="text" placeholder="Mobile Number" required>
+      <textarea rows="5" placeholder="Write your complaint..." required></textarea>
+      <button type="submit">Submit Complaint</button>
+      <p id="message" class="success"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Adecco.SRE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet - Adecco.SRE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Adecco.SRE</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="customer.html">New Customer</a>
+    <a href="complaint.html">Complaint</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="employee-login.html">Employee Login</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h3>Wallet System</h3>
+
+  <div class="form-box">
+    <h4>Wallet Balance: ₹ <span id="balance">5000</span></h4>
+
+    <form onsubmit="showMessage('Wallet Updated Successfully!'); return false;">
+      <input type="number" placeholder="Enter Amount" required>
+      <button type="submit">Add Money</button>
+      <p id="message" class="success"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Adecco.SRE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Login - Adecco.SRE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Adecco.SRE</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="customer.html">New Customer</a>
+    <a href="complaint.html">Complaint</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="employee-login.html">Employee Login</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h3>Employee Login</h3>
+
+  <div class="form-box">
+    <form action="dashboard.html">
+      <input type="text" placeholder="Employee ID" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Adecco.SRE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Adecco.SRE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Adecco.SRE Dashboard</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="customer.html">New Customer</a>
+    <a href="complaint.html">Complaint</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="employee-login.html">Logout</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h3>Welcome Employee</h3>
+  <p>This is the employee dashboard where you can manage customer services.</p>
+
+  <div class="grid" style="margin-top:25px;">
+    <div class="card">
+      <h4>Total Customers</h4>
+      <p>125</p>
+    </div>
+
+    <div class="card">
+      <h4>Total Complaints</h4>
+      <p>35</p>
+    </div>
+
+    <div class="card">
+      <h4>Wallet Transactions</h4>
+      <p>78</p>
+    </div>
+
+    <div class="card">
+      <h4>Pending Tickets</h4>
+      <p>10</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Adecco.SRE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
